@@ -2,7 +2,7 @@
 
 Turn your vintage Deutsche Bundespost FeTAp 0111 phone into a unique game controller! This project transforms an old phone into a numpad controller, perfect for playing retro games like Hugo.
 
-[![Watch the Video](https://img.shields.io/badge/YouTube-Watch%20Tutorial-red)](your-video-url-here)
+[![Watch the Video](https://img.shields.io/badge/YouTube-Watch%20Tutorial-red)](https://youtu.be/7n7WMO9uasc)
 
 ## 🎮 Project Overview
 
@@ -73,7 +73,7 @@ Connect your FeTAp 0111 keypad to the ESP32-S3-ZERO according to this wiring dia
 
 ## 📺 Video Tutorial
 
-Check out the complete build and demonstration in my YouTube video: [Link to your video]
+Check out the complete build and demonstration in my YouTube video: [https://youtu.be/7n7WMO9uasc]
 
 ## 📝 License
 
